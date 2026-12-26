@@ -2,6 +2,23 @@ import { Song, Setlist } from '../types/song';
 
 export const SAMPLE_SONGS: Song[] = [
   {
+    "id": "song-1798256326610",
+    "title": "สดุดี1 (Psalm1)  บุคคลผู้เป็นสุข",
+    "artist": "",
+    "key": "C",
+    "originalKey": "C",
+    "tempo": 120,
+    "timeSignature": "4/4",
+    "capo": 0,
+    "duration": 180,
+    "tags": [
+      "Worship"
+    ],
+    "notes": "",
+    "chordProContent": "{c: Verse 1}\n  E          G#m       F#m  \n1.บุคคลผู้เป็นสุขคือผู้ไม่ดำเนินตาม\n     B        E  G#m F#m B  \nคำแนะนำของคนอธรรม\n  E        G#m  \nไม่ยืนอยู่ในทางของคนบาป\n  F#m     B          E    G#m F#m B    \nไม่นั่งอยู่ในที่นั่งของคนชอบเยาะเย้ย\n\n{c: Chorus}\n       A       B  \n*** แต่ความปิติยินดีของผู้นั้น\nG#m       C#m         F#m  \nอยู่ในธรรมบัญญัติ ของพระยาเวห์\n       B                  E  \nเขาใคร่ครวญทั้งกลางวัน และกลางคืน\nA            B        G#m  C#m  \nเขาเป็นเหมือนต้นไม้ ที่ปลูกไว้ริมธารน้ำ\n     F#m    B       F#m   B  \nซึ่งเกิดผลตามฤดูกาล และใบก็ไม่แห้งเหี่ยว\n  F#m      B    E  \nทุกอย่างที่เขาทำก็จำเริญขึ้น\n\n{c: Verse 2}\n  E        G#m  \n2.คนอธรรมไม่เป็นเช่นนั้น\n  F#m             B         E   G#m F#m B      \nแต่เป็นเหมือนแกลบ ซึ่งลมพัดพากระจายไป\n  E        G#m      F#m  \nฉะนั้นคนบาปอธรรมจะไม่ได้ยืนชุมนุม\n    B         E   G#m F#m B  \nสรรเสริญร่วมกันกับพี่น้อง\n",
+    "lastModified": 1798256326610
+  },
+  {
     "id": "song-1797081478787",
     "title": "เวลาฉลองพระเยซู",
     "artist": "",
